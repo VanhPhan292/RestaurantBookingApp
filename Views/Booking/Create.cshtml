@@ -1,0 +1,64 @@
+@model BookingViewModel
+@{
+    ViewData["Title"] = "Đặt bàn";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="form-container">
+    <h1>Đặt bàn</h1>
+
+    <form method="post" class="form">
+        @if (!ViewData.ModelState.IsValid)
+        {
+            <div class="alert alert-error">
+                <p>Vui lòng kiểm tra lại các thông tin:</p>
+                <ul>
+                    @foreach (var modelState in ViewData.ModelState.Values)
+                    {
+                        @foreach (var error in modelState.Errors)
+                        {
+                            <li>@error.ErrorMessage</li>
+                        }
+                    }
+                </ul>
+            </div>
+        }
+
+        <div class="form-group">
+            <label for="FullName">Họ tên</label>
+            <input type="text" id="FullName" name="FullName" required placeholder="Nhập họ tên">
+            <span class="error">@Html.ValidationMessage("FullName")</span>
+        </div>
+
+        <div class="form-group">
+            <label for="PhoneNumber">Số điện thoại</label>
+            <input type="tel" id="PhoneNumber" name="PhoneNumber" required placeholder="Nhập số điện thoại">
+            <span class="error">@Html.ValidationMessage("PhoneNumber")</span>
+        </div>
+
+        <div class="form-group">
+            <label for="BookingDate">Ngày đặt bàn</label>
+            <input type="date" id="BookingDate" name="BookingDate" required>
+            <span class="error">@Html.ValidationMessage("BookingDate")</span>
+        </div>
+
+        <div class="form-group">
+            <label for="BookingTime">Giờ đặt bàn</label>
+            <input type="time" id="BookingTime" name="BookingTime" required>
+            <span class="error">@Html.ValidationMessage("BookingTime")</span>
+        </div>
+
+        <div class="form-group">
+            <label for="NumberOfGuests">Số người</label>
+            <input type="number" id="NumberOfGuests" name="NumberOfGuests" min="1" max="50" required placeholder="Số người (1-50)">
+            <span class="error">@Html.ValidationMessage("NumberOfGuests")</span>
+        </div>
+
+        <div class="form-group">
+            <label for="Notes">Ghi chú (tùy chọn)</label>
+            <textarea id="Notes" name="Notes" rows="4" placeholder="Ghi chú thêm (ví dụ: lễ kỉ niệm, sinh nhật, yêu cầu bàn đặc biệt...)"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Đặt bàn</button>
+    </form>
+</div>

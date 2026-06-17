@@ -1,0 +1,6 @@
+2026-06-07 16:39:33.392 +07:00 [WRN] Microsoft.EntityFrameworkCore.Model.Validation No store type was specified for the decimal property 'Price' on entity type 'MenuItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-06-07 16:39:34.761 +07:00 [INF] Microsoft.EntityFrameworkCore.Migrations No migrations were applied. The database is already up to date.
+2026-06-07 16:39:35.546 +07:00 [INF] Microsoft.Hosting.Lifetime Now listening on: http://localhost:5000
+2026-06-07 16:39:35.552 +07:00 [INF] Microsoft.Hosting.Lifetime Application started. Press Ctrl+C to shut down.
+2026-06-07 16:39:35.558 +07:00 [INF] Microsoft.Hosting.Lifetime Hosting environment: Production
+2026-06-07 16:39:35.561 +07:00 [INF] Microsoft.Hosting.Lifetime Content root path: C:\Users\vanhphan\Downloads\Web\RestaurantBookingApp

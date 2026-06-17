@@ -1,0 +1,259 @@
+2026-06-05 15:50:32.315 +07:00 [WRN] Microsoft.EntityFrameworkCore.Model.Validation No store type was specified for the decimal property 'Price' on entity type 'MenuItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-06-05 15:50:33.514 +07:00 [WRN] Microsoft.EntityFrameworkCore.Model.Validation No store type was specified for the decimal property 'Price' on entity type 'MenuItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-06-05 15:50:35.251 +07:00 [INF] Microsoft.EntityFrameworkCore.Migrations No migrations were applied. The database is already up to date.
+2026-06-05 15:50:35.551 +07:00 [ERR] Microsoft.EntityFrameworkCore.Database.Command Failed executing DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = N'admin'
+2026-06-05 15:50:35.591 +07:00 [ERR] Microsoft.EntityFrameworkCore.Query An exception occurred while iterating over the results of a query for context type 'RestaurantBookingApp.Data.ApplicationDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'Users'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:7d3fc462-2aad-4aec-9e3b-4b63b8ae2af7
+Error Number:208,State:1,Class:16
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'Users'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:7d3fc462-2aad-4aec-9e3b-4b63b8ae2af7
+Error Number:208,State:1,Class:16
+2026-06-05 15:50:35.629 +07:00 [ERR] Program An error occurred while migrating the database.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'Users'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+   at System.Linq.Enumerable.TryGetSingle[TSource](IEnumerable`1 source, Boolean& found)
+   at lambda_method43(Closure, QueryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.Execute[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.Execute[TResult](Expression expression)
+   at Program.<<Main>$>g__SeedDemoData|0_7(ApplicationDbContext context) in C:\Users\vanhphan\Downloads\Web\RestaurantBookingApp\Program.cs:line 207
+   at Program.<Main>$(String[] args) in C:\Users\vanhphan\Downloads\Web\RestaurantBookingApp\Program.cs:line 72
+ClientConnectionId:7d3fc462-2aad-4aec-9e3b-4b63b8ae2af7
+Error Number:208,State:1,Class:16
+2026-06-05 15:50:36.024 +07:00 [INF] Microsoft.Hosting.Lifetime Now listening on: http://localhost:5000
+2026-06-05 15:50:36.026 +07:00 [INF] Microsoft.Hosting.Lifetime Application started. Press Ctrl+C to shut down.
+2026-06-05 15:50:36.028 +07:00 [INF] Microsoft.Hosting.Lifetime Hosting environment: Production
+2026-06-05 15:50:36.030 +07:00 [INF] Microsoft.Hosting.Lifetime Content root path: C:\Users\vanhphan\Downloads\Web\RestaurantBookingApp
+2026-06-05 15:54:03.223 +07:00 [WRN] Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware Failed to determine the https port for redirect.
+2026-06-05 15:54:03.310 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: Anonymous | IP: ::1
+2026-06-05 15:54:11.162 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1
+2026-06-05 15:54:19.526 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [LOGIN_ATTEMPT] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+2026-06-05 15:54:19.601 +07:00 [ERR] Microsoft.EntityFrameworkCore.Database.Command Failed executing DbCommand (20ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+FROM [Users] AS [u]
+WHERE [u].[Username] = @__username_0
+2026-06-05 15:54:19.617 +07:00 [ERR] Microsoft.EntityFrameworkCore.Query An exception occurred while iterating over the results of a query for context type 'RestaurantBookingApp.Data.ApplicationDbContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'Users'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:7d3fc462-2aad-4aec-9e3b-4b63b8ae2af7
+Error Number:208,State:1,Class:16
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'Users'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:7d3fc462-2aad-4aec-9e3b-4b63b8ae2af7
+Error Number:208,State:1,Class:16
+2026-06-05 15:54:19.665 +07:00 [ERR] Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddleware An unhandled exception has occurred while executing the request.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid object name 'Users'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+   at System.Linq.Enumerable.TryGetSingle[TSource](IEnumerable`1 source, Boolean& found)
+   at lambda_method72(Closure, QueryContext)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.Execute[TResult](Expression query)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.Execute[TResult](Expression expression)
+   at RestaurantBookingApp.Services.UserService.GetUserByUsernameAsync(String username) in C:\Users\vanhphan\Downloads\Web\RestaurantBookingApp\Services\UserService.cs:line 33
+   at RestaurantBookingApp.Controllers.AccountController.Login(LoginViewModel model) in C:\Users\vanhphan\Downloads\Web\RestaurantBookingApp\Controllers\AccountController.cs:line 94
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.TaskOfIActionResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeNextResourceFilter>g__Awaited|25_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Rethrow(ResourceExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.InvokeFilterPipelineAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Awaited|17_0(ResourceInvoker invoker, Task task, IDisposable scope)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Session.SessionMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Diagnostics.ExceptionHandlerMiddlewareImpl.<Invoke>g__Awaited|10_0(ExceptionHandlerMiddlewareImpl middleware, HttpContext context, Task task)
+ClientConnectionId:7d3fc462-2aad-4aec-9e3b-4b63b8ae2af7
+Error Number:208,State:1,Class:16
+2026-06-05 15:54:19.721 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: POST /Error/Index | Controller: Error | Action: Index | Username: Anonymous | IP: ::1
+2026-06-05 15:59:28.369 +07:00 [WRN] Microsoft.EntityFrameworkCore.Model.Validation No store type was specified for the decimal property 'Price' on entity type 'MenuItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-06-05 15:59:29.443 +07:00 [INF] Microsoft.EntityFrameworkCore.Migrations No migrations were applied. The database is already up to date.
+2026-06-05 15:59:30.637 +07:00 [INF] Microsoft.Hosting.Lifetime Now listening on: http://localhost:5011
+2026-06-05 15:59:30.639 +07:00 [INF] Microsoft.Hosting.Lifetime Application started. Press Ctrl+C to shut down.
+2026-06-05 15:59:30.642 +07:00 [INF] Microsoft.Hosting.Lifetime Hosting environment: Production
+2026-06-05 15:59:30.643 +07:00 [INF] Microsoft.Hosting.Lifetime Content root path: C:\Users\vanhphan\Downloads\Web\RestaurantBookingApp
+2026-06-05 15:59:33.739 +07:00 [WRN] Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware Failed to determine the https port for redirect.
+2026-06-05 15:59:33.815 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: Anonymous | IP: ::1
+2026-06-05 16:02:41.552 +07:00 [INF] Microsoft.Hosting.Lifetime Application is shutting down...
+2026-06-05 16:02:50.242 +07:00 [WRN] Microsoft.EntityFrameworkCore.Model.Validation No store type was specified for the decimal property 'Price' on entity type 'MenuItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-06-05 16:02:50.866 +07:00 [INF] Microsoft.EntityFrameworkCore.Migrations No migrations were applied. The database is already up to date.
+2026-06-05 16:02:51.755 +07:00 [INF] Microsoft.Hosting.Lifetime Now listening on: http://localhost:5000
+2026-06-05 16:02:51.761 +07:00 [INF] Microsoft.Hosting.Lifetime Application started. Press Ctrl+C to shut down.
+2026-06-05 16:02:51.764 +07:00 [INF] Microsoft.Hosting.Lifetime Hosting environment: Production
+2026-06-05 16:02:51.767 +07:00 [INF] Microsoft.Hosting.Lifetime Content root path: C:\Users\vanhphan\Downloads\Web\RestaurantBookingApp
+2026-06-05 16:02:55.626 +07:00 [WRN] Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware Failed to determine the https port for redirect.
+2026-06-05 16:02:55.945 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: Anonymous | IP: ::1
+2026-06-05 16:02:57.530 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1
+2026-06-05 16:03:02.651 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [LOGIN_ATTEMPT] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+2026-06-05 16:03:02.777 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [LOGIN_SUCCESS] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+2026-06-05 16:03:02.820 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+2026-06-05 16:05:16.654 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: admin | IP: ::1
+2026-06-05 17:21:40.677 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+2026-06-05 17:21:42.782 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: admin | IP: ::1
+2026-06-05 17:21:44.379 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+2026-06-05 17:21:46.387 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+2026-06-05 17:21:47.580 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+2026-06-05 17:22:18.322 +07:00 [WRN] Microsoft.EntityFrameworkCore.Model.Validation No store type was specified for the decimal property 'Price' on entity type 'MenuItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-06-05 17:22:18.756 +07:00 [INF] Microsoft.EntityFrameworkCore.Migrations No migrations were applied. The database is already up to date.
+2026-06-05 17:22:19.472 +07:00 [ERR] Microsoft.Extensions.Hosting.Internal.Host Hosting failed to start
+System.IO.IOException: Failed to bind to address http://127.0.0.1:5000: address already in use.
+ ---> Microsoft.AspNetCore.Connections.AddressInUseException: Only one usage of each socket address (protocol/network address/port) is normally permitted.
+ ---> System.Net.Sockets.SocketException (10048): Only one usage of each socket address (protocol/network address/port) is normally permitted.
+   at System.Net.Sockets.Socket.UpdateStatusAfterSocketErrorAndThrowException(SocketError error, Boolean disconnectOnFailure, String callerName)
+   at System.Net.Sockets.Socket.DoBind(EndPoint endPointSnapshot, SocketAddress socketAddress)
+   at System.Net.Sockets.Socket.Bind(EndPoint localEP)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportOptions.CreateDefaultBoundListenSocket(EndPoint endpoint)
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketConnectionListener.Bind()
+   at Microsoft.AspNetCore.Server.Kestrel.Transport.Sockets.SocketTransportFactory.BindAsync(EndPoint endpoint, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.Infrastructure.TransportManager.BindAsync(EndPoint endPoint, ConnectionDelegate connectionDelegate, EndpointConfig endpointConfig, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.<>c__DisplayClass28_0`1.<<StartAsync>g__OnBind|0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindEndpointAsync(ListenOptions endpoint, AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.LocalhostListenOptions.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.AddressesStrategy.BindAsync(AddressBindContext context, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.Internal.AddressBinder.BindAsync(ListenOptions[] listenOptions, AddressBindContext context, Func`2 useHttps, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.BindAsync(CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Server.Kestrel.Core.KestrelServerImpl.StartAsync[TContext](IHttpApplication`1 application, CancellationToken cancellationToken)
+   at Microsoft.AspNetCore.Hosting.GenericWebHostService.StartAsync(CancellationToken cancellationToken)
+   at Microsoft.Extensions.Hosting.Internal.Host.<StartAsync>b__15_1(IHostedService service, CancellationToken token)
+   at Microsoft.Extensions.Hosting.Internal.Host.ForeachService[T](IEnumerable`1 services, CancellationToken token, Boolean concurrent, Boolean abortOnFirstException, List`1 exceptions, Func`3 operation)
+2026-06-05 17:30:21.743 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: admin | IP: ::1
+2026-06-05 17:30:22.258 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+2026-06-05 17:30:23.493 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: admin | IP: ::1
+2026-06-05 17:30:23.887 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: admin | IP: ::1
+2026-06-05 17:33:10.637 +07:00 [INF] Microsoft.Hosting.Lifetime Application is shutting down...
+2026-06-05 17:33:18.551 +07:00 [WRN] Microsoft.EntityFrameworkCore.Model.Validation No store type was specified for the decimal property 'Price' on entity type 'MenuItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-06-05 17:33:19.087 +07:00 [INF] Microsoft.EntityFrameworkCore.Migrations No migrations were applied. The database is already up to date.
+2026-06-05 17:33:20.040 +07:00 [INF] Microsoft.Hosting.Lifetime Now listening on: http://localhost:5000
+2026-06-05 17:33:20.048 +07:00 [INF] Microsoft.Hosting.Lifetime Application started. Press Ctrl+C to shut down.
+2026-06-05 17:33:20.052 +07:00 [INF] Microsoft.Hosting.Lifetime Hosting environment: Production
+2026-06-05 17:33:20.057 +07:00 [INF] Microsoft.Hosting.Lifetime Content root path: C:\Users\vanhphan\Downloads\Web\RestaurantBookingApp
+2026-06-05 17:33:42.932 +07:00 [WRN] Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware Failed to determine the https port for redirect.
+2026-06-05 17:33:43.135 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+2026-06-05 17:33:51.955 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: Anonymous | IP: ::1
+2026-06-05 17:33:54.073 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1
+2026-06-05 17:33:59.511 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [LOGIN_ATTEMPT] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+2026-06-05 17:33:59.643 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [LOGIN_SUCCESS] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+2026-06-05 17:33:59.684 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+2026-06-05 17:35:19.325 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: admin | IP: ::1
+2026-06-05 17:35:20.275 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: admin | IP: ::1
+2026-06-05 17:35:21.224 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: admin | IP: ::1
+2026-06-05 17:35:24.361 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+2026-06-05 17:35:43.385 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+2026-06-05 17:35:44.128 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Admin/Users | Controller: Admin | Action: Users | Username: admin | IP: ::1
+2026-06-05 17:36:08.993 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [LOGOUT] Username: admin | IP: ::1 | Endpoint: POST /Account/LogoutPost
+2026-06-05 17:36:09.006 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: Anonymous | IP: ::1
+2026-06-05 17:36:10.610 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1
+2026-06-05 17:36:16.032 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [LOGIN_ATTEMPT] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+2026-06-05 17:36:16.125 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [LOGIN_SUCCESS] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+2026-06-05 17:36:16.135 +07:00 [INF] RestaurantBookingApp.Services.LoggingService [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+2026-06-05 18:02:00.684 +07:00 [INF] Microsoft.Hosting.Lifetime Application is shutting down...

@@ -1,0 +1,610 @@
+warn: Microsoft.EntityFrameworkCore.Model.Validation[30000]
+      No store type was specified for the decimal property 'Price' on entity type 'MenuItem'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (20ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT 1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (13ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [MigrationId], [ProductVersion]
+      FROM [__EFMigrationsHistory]
+      ORDER BY [MigrationId];
+info: Microsoft.EntityFrameworkCore.Migrations[20405]
+      No migrations were applied. The database is already up to date.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = N'admin'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = N'user1'
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT CASE
+          WHEN EXISTS (
+              SELECT 1
+              FROM [MenuItems] AS [m]) THEN CAST(1 AS bit)
+          ELSE CAST(0 AS bit)
+      END
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@p1='?' (DbType = Int32), @p0='?' (Size = 255), @p3='?' (DbType = Int32), @p2='?' (Size = 255)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      UPDATE [Users] SET [PasswordHash] = @p0
+      OUTPUT 1
+      WHERE [Id] = @p1;
+      UPDATE [Users] SET [PasswordHash] = @p2
+      OUTPUT 1
+      WHERE [Id] = @p3;
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5000
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Production
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: C:\Users\vanhphan\Downloads\Web\RestaurantBookingApp
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGOUT] Username:  | IP: ::1 | Endpoint: GET /Account/Logout
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGOUT] Username:  | IP: ::1 | Endpoint: GET /Account/Logout
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_ATTEMPT] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_SUCCESS] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_ATTEMPT] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_SUCCESS] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGOUT] Username: admin | IP: ::1 | Endpoint: POST /Account/LogoutPost
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGOUT] Username: admin | IP: ::1 | Endpoint: POST /Account/LogoutPost
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Account/Register | Controller: Account | Action: Register | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [REGISTER_ATTEMPT] Username: vanh | Email: vanhphan292@gmail.com | IP: ::1 | Endpoint: POST /Account/Register
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__email_0='?' (Size = 255)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Email] = @__email_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__email_0='?' (Size = 255)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Email] = @__email_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (15ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 255), @p2='?' (Size = 100), @p3='?' (DbType = Boolean), @p4='?' (Size = 255), @p5='?' (Size = 20), @p6='?' (Size = 50), @p7='?' (DbType = DateTime2), @p8='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Users] ([CreatedAt], [Email], [FullName], [IsActive], [PasswordHash], [PhoneNumber], [Role], [UpdatedAt], [Username])
+      OUTPUT INSERTED.[Id]
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [REGISTER_SUCCESS] Username: vanh | IP: ::1 | Endpoint: POST /Account/Register
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_ATTEMPT] Username: vanh | IP: ::1 | Endpoint: POST /Account/Login
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_SUCCESS] Username: vanh | IP: ::1 | Endpoint: POST /Account/Login
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [BOOKING_ATTEMPT] Username: vanh | Guests: 11 | Date: 2026-06-05 | IP: ::1 | Endpoint: POST /Booking/Create
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 10), @p2='?' (DbType = DateTime2), @p3='?' (Size = 100), @p4='?' (Size = 500), @p5='?' (DbType = Int32), @p6='?' (Size = 20), @p7='?' (Size = 50), @p8='?' (DbType = DateTime2), @p9='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Bookings] ([BookingDate], [BookingTime], [CreatedAt], [FullName], [Notes], [NumberOfGuests], [PhoneNumber], [Status], [UpdatedAt], [UserId])
+      OUTPUT INSERTED.[Id]
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [BOOKING_SUCCESS] Username: vanh | BookingId: 1 | IP: ::1 | Endpoint: POST /Booking/Create
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Category], [m].[CreatedAt], [m].[Description], [m].[IsAvailable], [m].[Name], [m].[Price]
+      FROM [MenuItems] AS [m]
+      WHERE [m].[IsAvailable] = CAST(1 AS bit)
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGOUT] Username: vanh | IP: ::1 | Endpoint: POST /Account/LogoutPost
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_ATTEMPT] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_SUCCESS] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin/Users | Controller: Admin | Action: Users | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGOUT] Username: admin | IP: ::1 | Endpoint: POST /Account/LogoutPost
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Account/Register | Controller: Account | Action: Register | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_ATTEMPT] Username: vanh | IP: ::1 | Endpoint: POST /Account/Login
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_SUCCESS] Username: vanh | IP: ::1 | Endpoint: POST /Account/Login
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Category], [m].[CreatedAt], [m].[Description], [m].[IsAvailable], [m].[Name], [m].[Price]
+      FROM [MenuItems] AS [m]
+      WHERE [m].[IsAvailable] = CAST(1 AS bit)
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Category], [m].[CreatedAt], [m].[Description], [m].[IsAvailable], [m].[Name], [m].[Price]
+      FROM [MenuItems] AS [m]
+      WHERE [m].[IsAvailable] = CAST(1 AS bit)
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Category], [m].[CreatedAt], [m].[Description], [m].[IsAvailable], [m].[Name], [m].[Price]
+      FROM [MenuItems] AS [m]
+      WHERE [m].[IsAvailable] = CAST(1 AS bit)
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Category], [m].[CreatedAt], [m].[Description], [m].[IsAvailable], [m].[Name], [m].[Price]
+      FROM [MenuItems] AS [m]
+      WHERE [m].[IsAvailable] = CAST(1 AS bit)
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (14ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGOUT] Username: vanh | IP: ::1 | Endpoint: POST /Account/LogoutPost
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_ATTEMPT] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+warn: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_FAILED] Username: admin | Reason: Invalid password | IP: ::1 | Endpoint: POST /Account/Login
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_ATTEMPT] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_SUCCESS] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin/Users | Controller: Admin | Action: Users | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Category], [m].[CreatedAt], [m].[Description], [m].[IsAvailable], [m].[Name], [m].[Price]
+      FROM [MenuItems] AS [m]
+      WHERE [m].[IsAvailable] = CAST(1 AS bit)
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Category], [m].[CreatedAt], [m].[Description], [m].[IsAvailable], [m].[Name], [m].[Price]
+      FROM [MenuItems] AS [m]
+      WHERE [m].[IsAvailable] = CAST(1 AS bit)
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGOUT] Username: admin | IP: ::1 | Endpoint: POST /Account/LogoutPost
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_ATTEMPT] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (23ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_SUCCESS] Username: admin | IP: ::1 | Endpoint: POST /Account/Login
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (25ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (252ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Category], [m].[CreatedAt], [m].[Description], [m].[IsAvailable], [m].[Name], [m].[Price]
+      FROM [MenuItems] AS [m]
+      WHERE [m].[IsAvailable] = CAST(1 AS bit)
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: admin | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (53ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (29ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Admin | Controller: Admin | Action: Index | Username: admin | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGOUT] Username: admin | IP: ::1 | Endpoint: POST /Account/LogoutPost
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_ATTEMPT] Username: vanh | IP: ::1 | Endpoint: POST /Account/Login
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGIN_SUCCESS] Username: vanh | IP: ::1 | Endpoint: POST /Account/Login
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (9ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Category], [m].[CreatedAt], [m].[Description], [m].[IsAvailable], [m].[Name], [m].[Price]
+      FROM [MenuItems] AS [m]
+      WHERE [m].[IsAvailable] = CAST(1 AS bit)
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [BOOKING_ATTEMPT] Username: vanh | Guests: 1 | Date: 2026-06-08 | IP: ::1 | Endpoint: POST /Booking/Create
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 10), @p2='?' (DbType = DateTime2), @p3='?' (Size = 100), @p4='?' (Size = 500), @p5='?' (DbType = Int32), @p6='?' (Size = 20), @p7='?' (Size = 50), @p8='?' (DbType = DateTime2), @p9='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Bookings] ([BookingDate], [BookingTime], [CreatedAt], [FullName], [Notes], [NumberOfGuests], [PhoneNumber], [Status], [UpdatedAt], [UserId])
+      OUTPUT INSERTED.[Id]
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [BOOKING_SUCCESS] Username: vanh | BookingId: 2 | IP: ::1 | Endpoint: POST /Booking/Create
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/Create | Controller: Booking | Action: Create | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Booking/MyBookings | Controller: Booking | Action: MyBookings | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SELECT [b].[Id], [b].[BookingDate], [b].[BookingTime], [b].[CreatedAt], [b].[FullName], [b].[Notes], [b].[NumberOfGuests], [b].[PhoneNumber], [b].[Status], [b].[UpdatedAt], [b].[UserId]
+      FROM [Bookings] AS [b]
+      WHERE [b].[UserId] = @__userId_0
+      ORDER BY [b].[CreatedAt] DESC
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Menu | Controller: Menu | Action: Index | Username: vanh | IP: ::1
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [m].[Id], [m].[Category], [m].[CreatedAt], [m].[Description], [m].[IsAvailable], [m].[Name], [m].[Price]
+      FROM [MenuItems] AS [m]
+      WHERE [m].[IsAvailable] = CAST(1 AS bit)
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: vanh | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [LOGOUT] Username: vanh | IP: ::1 | Endpoint: POST /Account/LogoutPost
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET / | Controller: Home | Action: Index | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Account/Register | Controller: Account | Action: Register | Username: Anonymous | IP: ::1
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [REGISTER_ATTEMPT] Username: hehe | Email: hehe@gmail.com | IP: ::1 | Endpoint: POST /Account/Register
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__email_0='?' (Size = 255)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Email] = @__email_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@__username_0='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Username] = @__username_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@__email_0='?' (Size = 255)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[CreatedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[PasswordHash], [u].[PhoneNumber], [u].[Role], [u].[UpdatedAt], [u].[Username]
+      FROM [Users] AS [u]
+      WHERE [u].[Email] = @__email_0
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = DateTime2), @p1='?' (Size = 255), @p2='?' (Size = 100), @p3='?' (DbType = Boolean), @p4='?' (Size = 255), @p5='?' (Size = 20), @p6='?' (Size = 50), @p7='?' (DbType = DateTime2), @p8='?' (Size = 100)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Users] ([CreatedAt], [Email], [FullName], [IsActive], [PasswordHash], [PhoneNumber], [Role], [UpdatedAt], [Username])
+      OUTPUT INSERTED.[Id]
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [REGISTER_SUCCESS] Username: hehe | IP: ::1 | Endpoint: POST /Account/Register
+info: RestaurantBookingApp.Services.LoggingService[0]
+      [PAGE_ACCESS] Endpoint: GET /Account/Login | Controller: Account | Action: Login | Username: Anonymous | IP: ::1

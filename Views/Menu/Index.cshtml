@@ -1,0 +1,37 @@
+@model List<RestaurantBookingApp.Models.MenuItem>
+@{
+    ViewData["Title"] = "Thực đơn";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Thực đơn Nhà Hàng</h1>
+
+<div class="menu-section">
+    @if (Model == null || Model.Count == 0)
+    {
+        <p>Không có món ăn nào.</p>
+    }
+    else
+    {
+        @foreach (var item in Model.GroupBy(m => m.Category))
+        {
+            <div class="category-section">
+                <h2>@item.Key</h2>
+                <div class="menu-items">
+                    @foreach (var menuItem in item)
+                    {
+                        <div class="menu-card">
+                            <h3>@menuItem.Name</h3>
+                            <p class="description">@menuItem.Description</p>
+                            <p class="price">Giá: @menuItem.Price.ToString("N0") VNĐ</p>
+                        </div>
+                    }
+                </div>
+            </div>
+        }
+    }
+</div>
+
+<div class="menu-info">
+    <p>Mọi thắc mắc vui lòng liên hệ: 0123-456-789</p>
+</div>

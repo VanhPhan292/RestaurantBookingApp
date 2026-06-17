@@ -1,0 +1,45 @@
+@model List<RestaurantBookingApp.Models.Booking>
+@{
+    ViewData["Title"] = "Lịch sử đặt bàn";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Lịch sử đặt bàn của bạn</h1>
+
+<div class="bookings-section">
+    @if (Model == null || Model.Count == 0)
+    {
+        <p class="no-data">Bạn chưa có booking nào.</p>
+        <a href="/Booking/Create" class="btn btn-primary">Đặt bàn ngay</a>
+    }
+    else
+    {
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Ngày đặt</th>
+                    <th>Giờ</th>
+                    <th>Số người</th>
+                    <th>Trạng thái</th>
+                    <th>Ghi chú</th>
+                    <th>Ngày tạo</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var booking in Model)
+                {
+                    <tr>
+                        <td>#@booking.Id</td>
+                        <td>@booking.BookingDate.ToString("dd/MM/yyyy")</td>
+                        <td>@booking.BookingTime</td>
+                        <td>@booking.NumberOfGuests</td>
+                        <td><span class="badge badge-@booking.Status.ToLower()">@booking.Status</span></td>
+                        <td>@booking.Notes</td>
+                        <td>@booking.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</div>

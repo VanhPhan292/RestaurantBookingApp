@@ -1,0 +1,55 @@
+@model RestaurantBookingApp.Controllers.AdminViewModel
+@{
+    ViewData["Title"] = "Admin - Danh sách Booking";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Quản lý Booking</h1>
+
+<div class="admin-section">
+    <div class="admin-menu">
+        <a href="/Admin" class="btn btn-active">Danh sách Booking</a>
+        <a href="/Admin/Users" class="btn">Danh sách User</a>
+    </div>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Khách hàng</th>
+                <th>SĐT</th>
+                <th>Ngày đặt</th>
+                <th>Giờ</th>
+                <th>Số người</th>
+                <th>Trạng thái</th>
+                <th>Ghi chú</th>
+                <th>Ngày tạo</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model.Bookings == null || Model.Bookings.Count == 0)
+            {
+                <tr>
+                    <td colspan="9" class="text-center">Không có booking nào.</td>
+                </tr>
+            }
+            else
+            {
+                @foreach (var booking in Model.Bookings)
+                {
+                    <tr>
+                        <td>#@booking.Id</td>
+                        <td>@booking.FullName</td>
+                        <td>@booking.PhoneNumber</td>
+                        <td>@booking.BookingDate.ToString("dd/MM/yyyy")</td>
+                        <td>@booking.BookingTime</td>
+                        <td>@booking.NumberOfGuests</td>
+                        <td><span class="badge badge-@booking.Status.ToLower()">@booking.Status</span></td>
+                        <td>@booking.Notes</td>
+                        <td>@booking.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>

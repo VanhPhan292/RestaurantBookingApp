@@ -1,0 +1,64 @@
+@{
+    ViewData["Title"] = "Đăng ký";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="form-container">
+    <h1>Đăng ký tài khoản</h1>
+
+    <form method="post" class="form">
+        @if (!ViewData.ModelState.IsValid)
+        {
+            <div class="alert alert-error">
+                <p>Vui lòng kiểm tra lại các thông tin:</p>
+                <ul>
+                    @foreach (var modelState in ViewData.ModelState.Values)
+                    {
+                        @foreach (var error in modelState.Errors)
+                        {
+                            <li>@error.ErrorMessage</li>
+                        }
+                    }
+                </ul>
+            </div>
+        }
+
+        <div class="form-group">
+            <label for="Username">Username</label>
+            <input type="text" id="Username" name="Username" required placeholder="Nhập username">
+            <span class="error">@Html.ValidationMessage("Username")</span>
+        </div>
+
+        <div class="form-group">
+            <label for="Email">Email</label>
+            <input type="email" id="Email" name="Email" required placeholder="Nhập email">
+            <span class="error">@Html.ValidationMessage("Email")</span>
+        </div>
+
+        <div class="form-group">
+            <label for="FullName">Họ tên</label>
+            <input type="text" id="FullName" name="FullName" placeholder="Nhập họ tên">
+        </div>
+
+        <div class="form-group">
+            <label for="PhoneNumber">Số điện thoại</label>
+            <input type="tel" id="PhoneNumber" name="PhoneNumber" placeholder="Nhập số điện thoại">
+        </div>
+
+        <div class="form-group">
+            <label for="Password">Password</label>
+            <input type="password" id="Password" name="Password" required placeholder="Nhập password (tối thiểu 6 ký tự)">
+            <span class="error">@Html.ValidationMessage("Password")</span>
+        </div>
+
+        <div class="form-group">
+            <label for="ConfirmPassword">Xác nhận Password</label>
+            <input type="password" id="ConfirmPassword" name="ConfirmPassword" required placeholder="Xác nhận password">
+            <span class="error">@Html.ValidationMessage("ConfirmPassword")</span>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Đăng ký</button>
+    </form>
+
+    <p class="form-footer">Đã có tài khoản? <a href="/Account/Login">Đăng nhập tại đây</a></p>
+</div>

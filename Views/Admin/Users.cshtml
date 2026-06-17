@@ -1,0 +1,53 @@
+@model List<RestaurantBookingApp.Models.User>
+@{
+    ViewData["Title"] = "Admin - Danh sách User";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Quản lý User</h1>
+
+<div class="admin-section">
+    <div class="admin-menu">
+        <a href="/Admin" class="btn">Danh sách Booking</a>
+        <a href="/Admin/Users" class="btn btn-active">Danh sách User</a>
+    </div>
+
+    <table class="table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Username</th>
+                <th>Email</th>
+                <th>Họ tên</th>
+                <th>SĐT</th>
+                <th>Role</th>
+                <th>Trạng thái</th>
+                <th>Ngày tạo</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (Model == null || Model.Count == 0)
+            {
+                <tr>
+                    <td colspan="8" class="text-center">Không có user nào.</td>
+                </tr>
+            }
+            else
+            {
+                @foreach (var user in Model)
+                {
+                    <tr>
+                        <td>#@user.Id</td>
+                        <td>@user.Username</td>
+                        <td>@user.Email</td>
+                        <td>@user.FullName</td>
+                        <td>@user.PhoneNumber</td>
+                        <td><span class="badge badge-@user.Role.ToLower()">@user.Role</span></td>
+                        <td><span class="badge badge-@(user.IsActive ? "active" : "inactive")">@(user.IsActive ? "Hoạt động" : "Không hoạt động")</span></td>
+                        <td>@user.CreatedAt.ToString("dd/MM/yyyy HH:mm")</td>
+                    </tr>
+                }
+            }
+        </tbody>
+    </table>
+</div>

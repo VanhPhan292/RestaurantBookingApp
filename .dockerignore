@@ -1,0 +1,8 @@
+bin/
+obj/
+.git/
+.gitignore
+Logs/*.log
+.vs/
+.vscode/
+*.user
